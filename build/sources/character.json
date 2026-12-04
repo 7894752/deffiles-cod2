@@ -1,0 +1,71 @@
+{
+ "module": "character",
+ "original_sha256": "f68f59dd9a8317f305390ee4775999ca4db7eb7d186f2735f9bbf72e1e405a2b",
+ "compile_flag_sets": {
+  "nogs": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL"
+  ],
+  "nogs_ehsc_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/Oy-"
+  ]
+ },
+ "translation_units": [
+  {
+   "source": "src/deffiles/character/stdafx.cpp",
+   "obj": "stdafx.obj",
+   "flags": "nogs_ehsc_oyoff"
+  },
+  {
+   "source": "src/deffiles/character/assertive.cpp",
+   "obj": "assertive.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\assertive.cpp"
+  },
+  {
+   "source": "src/deffiles/character/character.cpp",
+   "obj": "character.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\character.cpp"
+  },
+  {
+   "source": "src/deffiles/shared/com_shared.cpp",
+   "obj": "com_shared.obj",
+   "flags": "nogs"
+  }
+ ],
+ "link_flags": [
+  "/nologo",
+  "/DLL",
+  "/BASE:0x10000000"
+ ],
+ "link_libraries": [
+  "kernel32.lib",
+  "user32.lib",
+  "gdi32.lib"
+ ],
+ "stamp": {
+  "timestamp": 1123797638
+ }
+}

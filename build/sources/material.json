@@ -1,0 +1,730 @@
+{
+ "module": "material",
+ "original_sha256": "7dad6e584f8da3d1c44ec2975f526e7b3f4a664d1df1ca9084348b9156a34782",
+ "compile_flag_sets": {
+  "nogs_ehsc_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc"
+  ],
+  "nogs_ehsc_ob2_yx": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/YX"
+  ],
+  "nogs_ehsc_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/Oy-"
+  ],
+  "nogs_ehsc_oyoff_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/Oy-"
+  ],
+  "nogs_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL"
+  ],
+  "nogs_ehsc_oyoff_cod2_material_converter": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/Oy-",
+   "/DCOD2_MATERIAL_CONVERTER"
+  ]
+ },
+ "include_dirs_first": [
+  "e:\\trees\\cod2src\\converters\\material",
+  "src/deffiles/material",
+  "src/deffiles/converters/shared"
+ ],
+ "include_dirs": [
+  "{dxsdk_dec2004}/Include",
+  "src/thirdparty/nvdxt_reconstructed",
+  "{nvdds}/inc"
+ ],
+ "compile_links": {
+  "e:\\trees\\cod2src\\converters\\material": "src/deffiles/material"
+ },
+ "precompiled_headers": {
+  "jinclude.h": "jpeg_pch.obj"
+ },
+ "translation_units": [
+  {
+   "source": "src/deffiles/shared/assertive.cpp",
+   "obj": "assertive.obj",
+   "flags": "nogs_ehsc_oyoff_cod2_material_converter",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\assertive.cpp"
+  },
+  {
+   "source": "src/deffiles/material/com_math.cpp",
+   "obj": "com_math.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_math.cpp"
+  },
+  {
+   "source": "src/deffiles/material/com_shared.cpp",
+   "obj": "com_shared.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_shared.cpp"
+  },
+  {
+   "source": "src/deffiles/material/compile.cpp",
+   "obj": "compile.obj",
+   "flags": "nogs_ehsc_oyoff_ob2",
+   "compile_path": ".\\compile.cpp"
+  },
+  {
+   "source": "src/deffiles/material/eval.cpp",
+   "obj": "eval.obj",
+   "flags": "nogs_ehsc_oyoff_ob2",
+   "compile_path": ".\\eval.cpp"
+  },
+  {
+   "source": "src/deffiles/converters/material/filebuffer.cpp",
+   "obj": "filebuffer.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\filebuffer.cpp"
+  },
+  {
+   "source": "src/deffiles/converters/material/image_composite.cpp",
+   "obj": "image_composite.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\image_composite.cpp"
+  },
+  {
+   "source": "src/deffiles/material/image_load.cpp",
+   "obj": "image_load.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\image_load.cpp"
+  },
+  {
+   "source": "src/deffiles/material/image_save.cpp",
+   "obj": "image_save.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\image_save.cpp"
+  },
+  {
+   "source": "src/deffiles/converters/material/image_format_mapping.cpp",
+   "obj": "image_format_mapping.obj",
+   "flags": "nogs_ehsc_oyoff"
+  },
+  {
+   "source": "src/deffiles/converters/material/image_save_pc.cpp",
+   "obj": "image_save_pc.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\image_save_pc.cpp"
+  },
+  {
+   "source": "src/deffiles/material/image_utils.cpp",
+   "obj": "image_utils.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\image_utils.cpp"
+  },
+  {
+   "source": "src/deffiles/converters/material/image_wavelet.cpp",
+   "obj": "image_wavelet.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\image_wavelet.cpp"
+  },
+  {
+   "source": "src/deffiles/material/material.cpp",
+   "obj": "material.obj",
+   "flags": "nogs_ehsc_oyoff_ob2",
+   "compile_path": ".\\material.cpp"
+  },
+  {
+   "source": "src/deffiles/material/md4.cpp",
+   "obj": "md4.obj",
+   "flags": "nogs_ehsc_oyoff_ob2",
+   "compile_path": ".\\md4.cpp"
+  },
+  {
+   "source": "src/deffiles/material/parse.cpp",
+   "obj": "parse.obj",
+   "flags": "nogs_ehsc_oyoff_ob2",
+   "compile_path": ".\\parse.cpp"
+  },
+  {
+   "source": "src/deffiles/material/profile.cpp",
+   "obj": "profile.obj",
+   "flags": "nogs_ehsc_oyoff"
+  },
+  {
+   "source": "src/deffiles/converters/shared/cosine_power_map.cpp",
+   "obj": "cosine_power_map.obj",
+   "flags": "nogs_ehsc_oyoff"
+  },
+  {
+   "source": "src/deffiles/converters/shared/utils.cpp",
+   "obj": "utils.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": "\\trees\\cod2src\\converters\\shared\\utils.cpp"
+  },
+  {
+   "source": "src/libs/nvdxt/ReadDXT.cpp",
+   "obj": "ReadDXT.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/fpReadDXT.cpp",
+   "obj": "fpReadDXT.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jpeg_pch.c",
+   "obj": "jpeg_pch.obj",
+   "flags": "nogs_ob2"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcphuff.c",
+   "obj": "jcphuff.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcdctmgr.c",
+   "obj": "jcdctmgr.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jfdctfst.c",
+   "obj": "jfdctfst.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jfdctflt.c",
+   "obj": "jfdctflt.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jccolor.c",
+   "obj": "jccolor.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jchuff.c",
+   "obj": "jchuff.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcinit.c",
+   "obj": "jcinit.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcmainct.c",
+   "obj": "jcmainct.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcprepct.c",
+   "obj": "jcprepct.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jccoefct.c",
+   "obj": "jccoefct.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcomapi.c",
+   "obj": "jcomapi.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcmarker.c",
+   "obj": "jcmarker.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcmaster.c",
+   "obj": "jcmaster.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcparam.c",
+   "obj": "jcparam.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdapimin.c",
+   "obj": "jdapimin.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdapistd.c",
+   "obj": "jdapistd.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcsample.c",
+   "obj": "jcsample.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdatasrc.c",
+   "obj": "jdatasrc.obj",
+   "flags": "nogs_ob2"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdcoefct.c",
+   "obj": "jdcoefct.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdcolor.c",
+   "obj": "jdcolor.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jddctmgr.c",
+   "obj": "jddctmgr.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdhuff.c",
+   "obj": "jdhuff.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdinput.c",
+   "obj": "jdinput.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdmainct.c",
+   "obj": "jdmainct.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdmarker.c",
+   "obj": "jdmarker.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdmaster.c",
+   "obj": "jdmaster.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdmerge.c",
+   "obj": "jdmerge.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdphuff.c",
+   "obj": "jdphuff.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdpostct.c",
+   "obj": "jdpostct.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdsample.c",
+   "obj": "jdsample.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdtrans.c",
+   "obj": "jdtrans.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jerror.c",
+   "obj": "jerror.obj",
+   "flags": "nogs_ob2"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jctrans.c",
+   "obj": "jctrans.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jdatadst.c",
+   "obj": "jdatadst.obj",
+   "flags": "nogs_ob2"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcapimin.c",
+   "obj": "jcapimin.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jcapistd.c",
+   "obj": "jcapistd.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jfdctint.c",
+   "obj": "jfdctint.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jidctflt.c",
+   "obj": "jidctflt.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jidctfst.c",
+   "obj": "jidctfst.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jidctint.c",
+   "obj": "jidctint.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jidctred.c",
+   "obj": "jidctred.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jmemmgr.c",
+   "obj": "jmemmgr.obj",
+   "flags": "nogs_ob2"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jmemnobs.c",
+   "obj": "jmemnobs.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jquant1.c",
+   "obj": "jquant1.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jquant2.c",
+   "obj": "jquant2.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/jpeg6b_cod2/jutils.c",
+   "obj": "jutils.obj",
+   "flags": "nogs_ob2",
+   "use_pch": "jinclude.h"
+  },
+  {
+   "source": "src/libs/nvdxt/NVI_NormalMapMaker32F.cpp",
+   "obj": "NVI_NormalMapMaker32F.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/NVI_Image32F.cpp",
+   "obj": "NVI_Image32F.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/NVI_Image.cpp",
+   "obj": "NVI_Image.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/NVI_Convolution.cpp",
+   "obj": "NVI_Convolution.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/NormalMapGenFloat.cpp",
+   "obj": "NormalMapGenFloat.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/zoom_image.cpp",
+   "obj": "zoom_image.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/zoom.cpp",
+   "obj": "zoom.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/zfloat.cpp",
+   "obj": "zfloat.obj",
+   "flags": "nogs_ehsc_ob2_yx"
+  },
+  {
+   "source": "src/libs/nvdxt/window.cpp",
+   "obj": "window.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/scanline.cpp",
+   "obj": "scanline.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/filt.cpp",
+   "obj": "filt.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/wu.cpp",
+   "obj": "wu.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/palette.cpp",
+   "obj": "palette.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/pal_Vqinit.cpp",
+   "obj": "pal_Vqinit.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/pal_Vqexp.cpp",
+   "obj": "pal_Vqexp.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/pal_Vqcmap.cpp",
+   "obj": "pal_Vqcmap.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/pal_Vq.cpp",
+   "obj": "pal_Vq.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/pal_Kd.cpp",
+   "obj": "pal_Kd.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/pal_dither.cpp",
+   "obj": "pal_dither.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/unsharp.cpp",
+   "obj": "unsharp.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/sharpen.cpp",
+   "obj": "sharpen.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/rgbe.cpp",
+   "obj": "rgbe.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/funsharp.cpp",
+   "obj": "funsharp.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/fsharpen.cpp",
+   "obj": "fsharpen.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/fp.cpp",
+   "obj": "fp.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/fastDXTC.cpp",
+   "obj": "fastDXTC.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/DXTregistry.cpp",
+   "obj": "DXTregistry.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/dxtlib.cpp",
+   "obj": "dxtlib.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/dxt_interface.cpp",
+   "obj": "dxt_interface.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/dxt_compress.cpp",
+   "obj": "dxt_compress.obj",
+   "flags": "nogs_ehsc_ob2"
+  },
+  {
+   "source": "src/libs/nvdxt/Compdcmp.cpp",
+   "obj": "Compdcmp.obj",
+   "flags": "nogs_ehsc_ob2"
+  }
+ ],
+ "static_libraries": {
+  "dds_front": [
+   "dxtlib.obj",
+   "ReadDXT.obj",
+   "fpReadDXT.obj"
+  ],
+  "nvdxt_driver": [
+   "zoom_image.obj",
+   "zoom.obj",
+   "zfloat.obj",
+   "window.obj",
+   "filt.obj",
+   "rgbe.obj",
+   "fp.obj",
+   "dxt_interface.obj",
+   "Compdcmp.obj"
+  ],
+  "nvdxt_scanline": [
+   "scanline.obj"
+  ],
+  "nvdxt": [
+   "NVI_NormalMapMaker32F.obj",
+   "NVI_Image32F.obj",
+   "NVI_Image.obj",
+   "NVI_Convolution.obj",
+   "NormalMapGenFloat.obj",
+   "wu.obj",
+   "palette.obj",
+   "pal_Vqinit.obj",
+   "pal_Vqexp.obj",
+   "pal_Vqcmap.obj",
+   "pal_Vq.obj",
+   "pal_Kd.obj",
+   "pal_dither.obj",
+   "unsharp.obj",
+   "sharpen.obj",
+   "funsharp.obj",
+   "fsharpen.obj",
+   "fastDXTC.obj",
+   "DXTregistry.obj",
+   "dxt_compress.obj"
+  ]
+ },
+ "link_flags": [
+  "/nologo",
+  "/DLL",
+  "/BASE:0x10000000"
+ ],
+ "link_libraries": [
+  "{sdk}/lib/winmm.lib",
+  "kernel32.lib",
+  "user32.lib",
+  "gdi32.lib",
+  "advapi32.lib",
+  "{sdk}/lib/uuid.lib",
+  "libcmt.lib",
+  "OLDNAMES.lib",
+  "@dds_front",
+  "@nvdxt_driver",
+  "@nvdxt_scanline",
+  "@nvdxt"
+ ],
+ "stamp": {
+  "timestamp": 1126746269
+ }
+}

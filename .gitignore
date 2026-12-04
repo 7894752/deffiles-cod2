@@ -1,0 +1,14 @@
+build/out/
+build/root/
+build/compile_links.lock
+__pycache__/
+*.pyc
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.pch
+*.tmp

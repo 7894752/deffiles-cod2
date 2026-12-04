@@ -1,0 +1,205 @@
+{
+ "module": "xanim",
+ "original_sha256": "4f22c1c306b7842db8144083ccf73d3b50d28fd786313ca2786edfa028ff2c0a",
+ "compile_flag_sets": {
+  "nogs_ehs_oyoff_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Oy-",
+   "/EHs"
+  ],
+  "nogs_ehs_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Oy-",
+   "/EHs"
+  ],
+  "nogs": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL"
+  ],
+  "nogs_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Oy-"
+  ],
+  "nogs_ehsc_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/Oy-"
+  ],
+  "nogs_ehsc_oyoff_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/Oy-"
+  ],
+  "nogs_op_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Op",
+   "/Oy-"
+  ],
+  "nogs_oyoff_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Oy-"
+  ]
+ },
+ "translation_units": [
+  {
+   "source": "src/deffiles/xanim/animation.cpp",
+   "obj": "animation.obj",
+   "flags": "nogs_ehs_oyoff_ob2",
+   "compile_path": ".\\animation.cpp"
+  },
+  {
+   "source": "src/deffiles/xanim/assertive.cpp",
+   "obj": "assertive.obj",
+   "flags": "nogs_ehsc_oyoff_ob2",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\assertive.cpp"
+  },
+  {
+   "source": "src/deffiles/xanim/buildmds.cpp",
+   "obj": "buildmds.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\buildmds.cpp"
+  },
+  {
+   "source": "src/deffiles/shared/cmdlib.cpp",
+   "obj": "cmdlib.obj",
+   "flags": "nogs_ehs_oyoff_ob2"
+  },
+  {
+   "source": "src/deffiles/xanim/com_math.cpp",
+   "obj": "com_math.obj",
+   "flags": "nogs_oyoff_ob2",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_math.cpp"
+  },
+  {
+   "source": "src/deffiles/shared/com_shared.cpp",
+   "obj": "com_shared.obj",
+   "flags": "nogs"
+  },
+  {
+   "source": "src/deffiles/xanim/q_parse.cpp",
+   "obj": "q_parse.obj",
+   "flags": "nogs_oyoff_ob2",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\q_parse.cpp"
+  },
+  {
+   "source": "src/deffiles/xanim/q_shared.cpp",
+   "obj": "q_shared.obj",
+   "flags": "nogs_oyoff_ob2",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\q_shared.cpp"
+  },
+  {
+   "source": "src/deffiles/shared/script.cpp",
+   "obj": "script.obj",
+   "flags": "nogs_ehs_oyoff"
+  },
+  {
+   "source": "src/deffiles/xanim/stdafx.cpp",
+   "obj": "stdafx.obj",
+   "flags": "nogs_oyoff"
+  },
+  {
+   "source": "src/deffiles/xanim/tangentspace.cpp",
+   "obj": "tangentspace.obj",
+   "flags": "nogs_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\tangentspace.cpp"
+  },
+  {
+   "source": "src/deffiles/xanim/xanimconverter.cpp",
+   "obj": "xanimconverter.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\xanimconverter.cpp"
+  }
+ ],
+ "link_flags": [
+  "/nologo",
+  "/DLL",
+  "/BASE:0x10000000"
+ ],
+ "link_libraries": [
+  "kernel32.lib",
+  "user32.lib",
+  "gdi32.lib"
+ ],
+ "stamp": {
+  "timestamp": 1119662914
+ }
+}

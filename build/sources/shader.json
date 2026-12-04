@@ -1,0 +1,67 @@
+{
+ "module": "shader",
+ "original_sha256": "5b30b59abd503e172c5567cbd7311a3cf27a1b791b93f7ebc8036b5f8dc19a02",
+ "compile_flag_sets": {
+  "gs_ehsc_zi": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Zi",
+   "/GS",
+   "/EHsc"
+  ]
+ },
+ "include_dirs_first": [
+  "src/deffiles/shader",
+  "src/deffiles/converters/shared"
+ ],
+ "include_dirs": [
+  "{dxsdk_summer2004}/Include"
+ ],
+ "translation_units": [
+  {
+   "source": "src/deffiles/shader/shader.cpp",
+   "obj": "shader.obj",
+   "flags": "gs_ehsc_zi",
+   "compile_path": ".\\shader.cpp"
+  },
+  {
+   "source": "src/deffiles/shader/utils.cpp",
+   "obj": "utils.obj",
+   "flags": "gs_ehsc_zi",
+   "compile_path": ".\\utils.cpp"
+  }
+ ],
+ "link_flags": [
+  "/nologo",
+  "/DLL",
+  "/BASE:0x10000000",
+  "/DEBUG",
+  "/PDB:shader.pdb",
+  "/OPT:REF",
+  "/OPT:ICF",
+  "/INCREMENTAL:NO",
+  "/PDBALTPATH:e:\\trees\\cod2src\\converters\\shader\\Release\\shader.pdb"
+ ],
+ "link_libraries": [
+  "{dxsdk_summer2004}/Lib/d3dx9.lib",
+  "kernel32.lib",
+  "user32.lib",
+  "gdi32.lib",
+  "advapi32.lib",
+  "uuid.lib"
+ ],
+ "stamp": {
+  "timestamp": 1107979819,
+  "rsds_guid_hex": "1cba1f6932be9647ababc2729fe09641",
+  "rsds_age": 4
+ }
+}

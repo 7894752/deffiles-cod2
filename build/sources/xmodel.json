@@ -1,0 +1,305 @@
+{
+ "module": "xmodel",
+ "original_sha256": "457370c2a4845a2b805e340df87e939e319c07c0adbc34d6498cca06b8c2ed56",
+ "compile_flag_sets": {
+  "nogs_ehs_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Oy-",
+   "/EHs"
+  ],
+  "nogs_ehsc_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/EHsc",
+   "/Oy-"
+  ],
+  "nogs_oyoff": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Oy-"
+  ],
+  "nogs_op_oyoff_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Op",
+   "/Oy-"
+  ],
+  "nogs": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob1",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL"
+  ],
+  "nogs_oyoff_ob2": [
+   "/nologo",
+   "/c",
+   "/O2",
+   "/Ob2",
+   "/GF",
+   "/Gy",
+   "/MT",
+   "/DWIN32",
+   "/DNDEBUG",
+   "/D_WINDOWS",
+   "/D_USRDLL",
+   "/Oy-"
+  ]
+ },
+ "translation_units": [
+  {
+   "source": "src/deffiles/xmodel/animation.cpp",
+   "obj": "animation.obj",
+   "flags": "nogs_ehs_oyoff",
+   "compile_path": ".\\animation.cpp",
+   "use_pch": "windows.h"
+  },
+  {
+   "source": "src/deffiles/shared/assertive.cpp",
+   "obj": "assertive.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\assertive.cpp"
+  },
+  {
+   "source": "src/deffiles/xmodel/buildmds.cpp",
+   "obj": "buildmds.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\buildmds.cpp"
+  },
+  {
+   "source": "src/deffiles/shared/cmdlib.cpp",
+   "obj": "cmdlib.obj",
+   "flags": "nogs_ehs_oyoff"
+  },
+  {
+   "source": "src/deffiles/xmodel/collvec.cpp",
+   "obj": "collvec.obj",
+   "flags": "nogs_oyoff",
+   "compile_path": "\\trees\\cod2src\\common\\collvec.cpp"
+  },
+  {
+   "source": "src/deffiles/xmodel/com_math.cpp",
+   "obj": "com_math.obj",
+   "flags": "nogs_oyoff_ob2",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\com_math.cpp"
+  },
+  {
+   "source": "src/deffiles/shared/com_shared.cpp",
+   "obj": "com_shared.obj",
+   "flags": "nogs"
+  },
+  {
+   "source": "src/deffiles/xmodel/q_parse.cpp",
+   "obj": "q_parse.obj",
+   "flags": "nogs_oyoff_ob2",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\q_parse.cpp"
+  },
+  {
+   "source": "src/deffiles/xmodel/q_shared.cpp",
+   "obj": "q_shared.obj",
+   "flags": "nogs_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\q_shared.cpp"
+  },
+  {
+   "source": "src/deffiles/shared/script.cpp",
+   "obj": "script.obj",
+   "flags": "nogs_ehsc_oyoff"
+  },
+  {
+   "source": "src/deffiles/xmodel/stdafx.cpp",
+   "obj": "stdafx.obj",
+   "flags": "nogs_oyoff"
+  },
+  {
+   "source": "src/deffiles/xmodel/animation_pch.cpp",
+   "obj": "animation_pch.obj",
+   "flags": "nogs_ehs_oyoff"
+  },
+  {
+   "source": "src/deffiles/xmodel/surfaceflags.cpp",
+   "obj": "surfaceflags.obj",
+   "flags": "nogs_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\surfaceflags.cpp"
+  },
+  {
+   "source": "src/deffiles/xmodel/tangentspace.cpp",
+   "obj": "tangentspace.obj",
+   "flags": "nogs_oyoff",
+   "compile_path": "\\trees\\cod2src\\src\\universal\\tangentspace.cpp"
+  },
+  {
+   "source": "src/deffiles/xmodel/xmodelconverter.cpp",
+   "obj": "xmodelconverter.obj",
+   "flags": "nogs_ehsc_oyoff",
+   "compile_path": ".\\xmodelconverter.cpp"
+  }
+ ],
+ "link_flags": [
+  "/nologo",
+  "/DLL",
+  "/BASE:0x10000000"
+ ],
+ "static_libraries": {
+  "d3dx9_mesh_image": {
+   "source_library": "{dxsdk_summer2004}/Lib/d3dx9.lib",
+   "members": [
+    "obj\\i386\\createmesh.obj",
+    "obj\\i386\\d3dxplane.obj",
+    "obj\\i386\\inffast.obj",
+    "obj\\i386\\init.obj",
+    "obj\\i386\\crackdecl.obj",
+    "obj\\i386\\d3dx9dbg.obj",
+    "obj\\i386\\d3dxmath.obj",
+    "obj\\i386\\psgpmesh.obj",
+    "obj\\i386\\loadx.obj",
+    "obj\\i386\\cbuffer.obj",
+    "obj\\i386\\cleanmesh.obj",
+    "obj\\i386\\cpudetect.obj",
+    "obj\\i386\\loadutil.obj",
+    "obj\\i386\\xfile.obj",
+    "obj\\i386\\cstack.obj",
+    "obj\\i386\\ssefasttable.obj",
+    "obj\\i386\\ssefasttable2.obj",
+    "obj\\i386\\d3dxmathx3d.obj",
+    "obj\\i386\\d3dxmathx86.obj",
+    "obj\\i386\\bufferedfile.obj",
+    "obj\\i386\\xtempl.obj",
+    "obj\\i386\\xzip.obj",
+    "obj\\i386\\xstrmrd.obj",
+    "obj\\i386\\d3dx9core.obj",
+    "obj\\i386\\binaryload.obj",
+    "obj\\i386\\xdata.obj",
+    "obj\\i386\\binarysave.obj",
+    "obj\\i386\\xparse.obj",
+    "obj\\i386\\d3dxquatsse.obj",
+    "obj\\i386\\d3dxmathsse.obj",
+    "obj\\i386\\arraymath.obj",
+    "obj\\i386\\float16.obj",
+    "obj\\i386\\arraymath2.obj",
+    "obj\\i386\\float162.obj",
+    "obj\\i386\\d3dxmathsse2.obj",
+    "obj\\i386\\d3dxquatsse2.obj",
+    "obj\\i386\\d3dxvec4.obj",
+    "obj\\i386\\d3dxvec2.obj",
+    "obj\\i386\\d3dxvec3.obj",
+    "obj\\i386\\x3d_quat.obj",
+    "obj\\i386\\x3d_matx.obj",
+    "obj\\i386\\x3d_vec3.obj",
+    "obj\\i386\\d3dxfloat16.obj",
+    "obj\\i386\\x3d_vec2.obj",
+    "obj\\i386\\x3d_vec4.obj",
+    "obj\\i386\\x3d_plane.obj",
+    "obj\\i386\\fastftoa.obj",
+    "obj\\i386\\xprim.obj",
+    "obj\\i386\\nfmcomp.obj",
+    "obj\\i386\\nfmdeco.obj",
+    "obj\\i386\\csprite.obj",
+    "obj\\i386\\cfont.obj",
+    "obj\\i386\\crendertosurface.obj",
+    "obj\\i386\\crendertoenvmap.obj",
+    "obj\\i386\\cline.obj",
+    "obj\\i386\\xobject.obj",
+    "obj\\i386\\d3dxtrigsse.obj",
+    "obj\\i386\\d3dxtrigsse2.obj",
+    "obj\\i386\\amdmath.obj",
+    "obj\\i386\\d3dx9tex.obj",
+    "obj\\i386\\ccodec.obj",
+    "obj\\i386\\cimage.obj",
+    "obj\\i386\\cblt.obj",
+    "obj\\i386\\clock.obj",
+    "obj\\i386\\fxlvm.obj",
+    "obj\\i386\\cfile.obj",
+    "obj\\i386\\cresource.obj",
+    "obj\\i386\\dxtn.obj",
+    "obj\\i386\\jdapistd.obj",
+    "obj\\i386\\jdapimin.obj",
+    "obj\\i386\\jdmarker.obj",
+    "obj\\i386\\jerror.obj",
+    "obj\\i386\\jcapimin.obj",
+    "obj\\i386\\jcapistd.obj",
+    "obj\\i386\\jcparam.obj",
+    "obj\\i386\\pngerror.obj",
+    "obj\\i386\\png.obj",
+    "obj\\i386\\pngwrite.obj",
+    "obj\\i386\\pngwio.obj",
+    "obj\\i386\\pngset.obj",
+    "obj\\i386\\pngread.obj",
+    "obj\\i386\\pngget.obj",
+    "obj\\i386\\pngtrans.obj",
+    "obj\\i386\\pngrtran.obj",
+    "obj\\i386\\pngrio.obj",
+    "obj\\i386\\d3dx9shader.obj",
+    "obj\\i386\\jdmaster.obj",
+    "obj\\i386\\jdinput.obj",
+    "obj\\i386\\jmemmgr.obj",
+    "obj\\i386\\jcomapi.obj",
+    "obj\\i386\\jutils.obj",
+    "obj\\i386\\jdmainct.obj",
+    "obj\\i386\\jdcoefct.obj"
+   ]
+  },
+  "d3dx9": {
+   "source_library": "{dxsdk_summer2004}/Lib/d3dx9.lib",
+   "exclude_members": [
+    "obj\\i386\\inffast.obj"
+   ]
+  }
+ },
+ "link_libraries": [
+  "@d3dx9_mesh_image",
+  "@d3dx9",
+  "kernel32.lib",
+  "user32.lib",
+  "gdi32.lib",
+  "advapi32.lib"
+ ],
+ "stamp": {
+  "timestamp": 1126838672
+ },
+ "precompiled_headers": {
+  "windows.h": "animation_pch.obj"
+ }
+}

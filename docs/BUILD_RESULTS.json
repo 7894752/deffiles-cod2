@@ -1,0 +1,83 @@
+{
+ "compiler": "Visual C++ .NET 2003 (cl 13.10.3077)",
+ "command": "python -I build/build.py --module all --identical --strict ...",
+ "results": [
+  {
+   "module": "defaultconvert",
+   "bytes": 57344,
+   "original_sha256": "03363ea62b47016c05a669e3223734d8f20380f114edffa61a1bf134d925149b",
+   "built_sha256": "03363ea62b47016c05a669e3223734d8f20380f114edffa61a1bf134d925149b",
+   "identical": true
+  },
+  {
+   "module": "configstringconvert",
+   "bytes": 53248,
+   "original_sha256": "1d8ffd220d364c7859b54e3b7cd553f6c892e906aaa3c85c814100df35768b96",
+   "built_sha256": "1d8ffd220d364c7859b54e3b7cd553f6c892e906aaa3c85c814100df35768b96",
+   "identical": true
+  },
+  {
+   "module": "xmodelalias",
+   "bytes": 77824,
+   "original_sha256": "39a3577fb3b9ea8284fce2be08359cb716c41479259364579be404ac75ace1e3",
+   "built_sha256": "39a3577fb3b9ea8284fce2be08359cb716c41479259364579be404ac75ace1e3",
+   "identical": true
+  },
+  {
+   "module": "mptype",
+   "bytes": 86016,
+   "original_sha256": "12287a8e5cb3e6db60ee6d2c0885a4dfbe1fcbd9fced686c777e6492dfcf7b74",
+   "built_sha256": "12287a8e5cb3e6db60ee6d2c0885a4dfbe1fcbd9fced686c777e6492dfcf7b74",
+   "identical": true
+  },
+  {
+   "module": "aitype",
+   "bytes": 86016,
+   "original_sha256": "70d447f2e1e69c9650ee81da58cb8241fdfbfde7cc5f08ea947b49233428adf0",
+   "built_sha256": "70d447f2e1e69c9650ee81da58cb8241fdfbfde7cc5f08ea947b49233428adf0",
+   "identical": true
+  },
+  {
+   "module": "character",
+   "bytes": 81920,
+   "original_sha256": "f68f59dd9a8317f305390ee4775999ca4db7eb7d186f2735f9bbf72e1e405a2b",
+   "built_sha256": "f68f59dd9a8317f305390ee4775999ca4db7eb7d186f2735f9bbf72e1e405a2b",
+   "identical": true
+  },
+  {
+   "module": "shader",
+   "bytes": 638976,
+   "original_sha256": "5b30b59abd503e172c5567cbd7311a3cf27a1b791b93f7ebc8036b5f8dc19a02",
+   "built_sha256": "5b30b59abd503e172c5567cbd7311a3cf27a1b791b93f7ebc8036b5f8dc19a02",
+   "identical": true
+  },
+  {
+   "module": "xanim",
+   "bytes": 163840,
+   "original_sha256": "4f22c1c306b7842db8144083ccf73d3b50d28fd786313ca2786edfa028ff2c0a",
+   "built_sha256": "4f22c1c306b7842db8144083ccf73d3b50d28fd786313ca2786edfa028ff2c0a",
+   "identical": true
+  },
+  {
+   "module": "xmodel",
+   "bytes": 446464,
+   "original_sha256": "457370c2a4845a2b805e340df87e939e319c07c0adbc34d6498cca06b8c2ed56",
+   "built_sha256": "457370c2a4845a2b805e340df87e939e319c07c0adbc34d6498cca06b8c2ed56",
+   "identical": true
+  },
+  {
+   "module": "light",
+   "bytes": 446464,
+   "original_sha256": "f134050af032b986474924756134c22075f0b0c2fc7cb98973dff7d1ec70a97e",
+   "built_sha256": "f134050af032b986474924756134c22075f0b0c2fc7cb98973dff7d1ec70a97e",
+   "identical": true
+  },
+  {
+   "module": "material",
+   "bytes": 528384,
+   "original_sha256": "7dad6e584f8da3d1c44ec2975f526e7b3f4a664d1df1ca9084348b9156a34782",
+   "built_sha256": "7dad6e584f8da3d1c44ec2975f526e7b3f4a664d1df1ca9084348b9156a34782",
+   "identical": true
+  }
+ ]
+}
